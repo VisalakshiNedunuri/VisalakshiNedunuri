@@ -1,19 +1,62 @@
-# Hi there 👋, I'm Visalakshi
+<h1 align="center">VISALAKSHI NEDUNURI</h1>
 
-## 🚀 About Me
-- 🎓 B.Tech CSE Graduate in **Computer Science and Engineering** at IIIT Srikakulam  
-- 📊 Passionate about **Full-stack Development and Artificial Intelligence**.  
-- 🌱 Currently learning: **Java Fullstack Development**,**MYSQL**
-- 🎯 Goal: To become a **Full Stack Developer integrated with AI**.  
+<h3 align="center">
+  Aspiring Full Stack Java Developer
+</h3>
 
----
+<p align="center">
+  Java &nbsp; | &nbsp; Spring Boot &nbsp; | &nbsp;
+  React.js &nbsp; | &nbsp; MySQL
+</p>
 
-## 🛠️ Tech Stack
-- **Languages:** core Java and  Advanced Java, Python, JavaScript, SQL, c  
-- **Frontend:** HTML, CSS, Javascript, React.js,Bootstrap
-- **Backend:** RestAPI,Django,Django Rest Framework,SpringBoot
-- **Database:** MySQL ,Oracle 
-- **Tools:** Eclipse,Git, GitHub, VS Code, MySQL Workbench ,Microsoft Excel,Google colab
+<p align="center">
+  Passionate about building practical applications,
+  developing REST APIs and creating meaningful software solutions.
+</p>
+
+<br>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>👩‍💻 Developer Profile</h3>
+      <p>
+        Computer Science graduate focused on Full Stack Java Development.
+        Interested in backend engineering and web application development.
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>⚙️ Core Technologies</h3>
+      <p>
+        Java, Spring Boot, React.js, JavaScript,
+        MySQL, Spring Data JPA and REST APIs.
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🚀 What I Build</h3>
+      <p>
+        Full Stack applications, RESTful services,
+        database-driven applications and interactive dashboards.
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎯 Current Focus</h3>
+      <p>
+        Strengthening Java development skills,
+        building practical projects and improving
+        problem-solving abilities.
+      </p>
+    </td>
+  </tr>
+</table>
+
+<br>
+
+<p align="center">
+  <b>BUILD • LEARN • INNOVATE</b>
+</p>
 
 ---
 
