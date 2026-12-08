@@ -143,7 +143,7 @@
 <hr/>
 ---
 
-## TECHNICAL SKILLS
+<h2 align="center">✦ TECHNICAL SKILLS ✦</h2>
 
 ### Programming Languages
 
@@ -189,7 +189,7 @@
 
 ---
 
-## TECHNICAL KNOWLEDGE
+<h2 align="center">✦ TECHNICAL KNOWLEDGE ✦</h2>
 
 | Area | Concepts |
 |---|---|
@@ -207,7 +207,7 @@
 
 ---
 
-## FEATURED PROJECTS
+<h2 align="center">✦ FEATURED PROJECTS ✦</h2>
 
 ### 01 · Asset Management System
 
@@ -247,28 +247,7 @@ An application designed to streamline IT support operations through centralized 
 
 ---
 
-## EDUCATION
-
-**Bachelor of Technology (B.Tech)**  
-**Branch:** Computer Science and Engineering  
-**Institution:** Rajiv Gandhi University of Knowledge Technologies (RGUKT), Srikakulam
-
----
-
-## CURRENT LEARNING & DEVELOPMENT
-
-Continuously strengthening my technical foundation through practical implementation and structured learning.
-
-- Strengthening Core Java and Advanced Java concepts.
-- Developing backend applications using Spring Boot.
-- Building interactive frontend applications with React.js.
-- Improving SQL and database management skills.
-- Practicing data structures and algorithms.
-- Exploring software development principles and coding best practices.
-
----
-
-## PROFESSIONAL INTERESTS
+<h2 align="center">✦ PROFESSIONAL INTERESTS ✦</h2>
 
 - Full Stack Java Development
 - Backend Engineering
