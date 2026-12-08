@@ -19,6 +19,68 @@
   Building practical applications through clean code,
   continuous learning and problem solving.
 </p>
+---
+<h2 align="center">✦ ABOUT ME ✦</h2>
+
+<p align="center">
+  <i>Driven by technology, continuous learning and innovation.</i>
+</p>
+
+<p align="center">
+  Computer Science graduate aspiring to become a Full Stack Java Developer,
+  passionate about building practical applications and exploring AI integration.
+</p>
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🎓 Academic Background</h3>
+      <p>
+        <b>B.Tech – Computer Science and Engineering</b><br>
+        Rajiv Gandhi University of Knowledge Technologies (RGUKT), Srikakulam.
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>💻 Development Focus</h3>
+      <p>
+        Building full stack applications using Java, Spring Boot,
+        React.js and MySQL, with an interest in clean and maintainable code.
+      </p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>⚙️ Technical Interests</h3>
+      <p>
+        Backend development, REST APIs, database management,
+        frontend integration and AI-powered applications.
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🌱 Learning & Exploring</h3>
+      <p>
+        Large Language Models (LLMs), Retrieval-Augmented Generation (RAG),
+        Generative AI, problem-solving and software engineering practices.
+      </p>
+    </td>
+  </tr>
+</table>
+
+<br>
+
+<h3 align="center">MY APPROACH</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Continuous_Learning-2563EB?style=flat-square">
+  <img src="https://img.shields.io/badge/Practical_Development-0891B2?style=flat-square">
+  <img src="https://img.shields.io/badge/Innovation-7C3AED?style=flat-square">
+</p>
+
+<p align="center">
+  <b>Learn continuously. Build thoughtfully. Grow professionally.</b>
+</p>
+
+<hr/>
 
 ---
 <h2 align="center">✦ PROFILE OVERVIEW ✦</h2>
@@ -92,6 +154,7 @@
 </p>
 
 <hr/>
+---
 ---
 <h2 align="center">✦ ABOUT ME ✦</h2>
 
