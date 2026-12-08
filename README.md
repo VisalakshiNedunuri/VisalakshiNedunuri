@@ -1,6 +1,6 @@
 <h1 align="center">VISALAKSHI NEDUNURI</h1>
 
-<h3 align="center">Aspiring Full Stack Java Developer</h3>
+<h3 align="center">Aspiring Full Stack Java Developer with  Integrated AI</h3>
 
 <p align="center">
   <strong>JAVA · SPRING BOOT · REACT.JS · MYSQL · PL/SQL· REST API DEVELOPMENT · RAG · LLMs · AI ·  </strong>
@@ -113,6 +113,8 @@ I enjoy exploring technologies, solving programming challenges, and transforming
 | Frontend Integration | Axios, API requests, HTML , CSS , Bootstrap , Javascript , React.js |
 | SQL | Joins, subqueries, aggregate functions, constraints, window functions |
 | Database | MySQL , PL/SQL , Triggers , Cursors , Functions |
+| LLMs | Ollama , Llama3 , Langchain , Embeddings , ChromaDB , Vector Spaces |
+| AI | GenAI , RAG | 
 | Problem Solving | Data structures and algorithms fundamentals |
 
 ---
