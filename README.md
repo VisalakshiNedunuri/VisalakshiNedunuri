@@ -258,14 +258,14 @@ An application designed to streamline IT support operations through centralized 
 
 ---
 
-## 📈 GitHub Stats  
+<h2 align="center">✦ GITHUB STATS ✦</h2>  
 
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=VisalakshiNedunuri&theme=gruvbox)  
 
 ![Profile Views](https://komarev.com/ghpvc/?username=VisalakshiNedunuri&color=blue)
 
 ---
-## 📫 CONNECT WITH ME
+<h2 align="center">✦ CONNECT WITH ME ✦</h2>
 
 I welcome opportunities to connect with fellow developers, collaborate on meaningful projects, exchange knowledge, and explore opportunities in software development.
 
