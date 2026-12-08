@@ -21,6 +21,78 @@
 </p>
 
 ---
+<h2 align="center">✦ PROFILE OVERVIEW ✦</h2>
+
+<p align="center">
+  <i>A little about my development journey, technology interests and goals.</i>
+</p>
+
+<table>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <h3>👩‍💻 01 · DEVELOPER PROFILE</h3>
+      <p>
+        Computer Science and Engineering graduate passionate about
+        Full Stack Development, software engineering and building
+        practical, user-focused applications.
+      </p>
+      <p>
+        <img src="https://img.shields.io/badge/Computer_Science-1E3A8A?style=flat-square" />
+        <img src="https://img.shields.io/badge/Software_Development-2563EB?style=flat-square" />
+      </p>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <h3>⚡ 02 · TECHNOLOGY ECOSYSTEM</h3>
+      <p>Technologies and tools I work with and explore:</p>
+      <p>
+        <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
+        <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
+        <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+        <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+        <img src="https://img.shields.io/badge/LLMs-7C3AED?style=flat-square" />
+        <img src="https://img.shields.io/badge/RAG-9333EA?style=flat-square" />
+        <img src="https://img.shields.io/badge/Generative_AI-DB2777?style=flat-square" />
+      </p>
+    </td>
+  </tr>
+
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <h3>🚀 03 · WHAT I BUILD</h3>
+      <p>
+        Full Stack web applications, RESTful services,
+        database-driven systems, interactive dashboards
+        and AI-integrated application concepts.
+      </p>
+      <p>
+        <img src="https://img.shields.io/badge/REST_APIs-005571?style=flat-square" />
+        <img src="https://img.shields.io/badge/Full_Stack-0F766E?style=flat-square" />
+        <img src="https://img.shields.io/badge/AI_Applications-9333EA?style=flat-square" />
+      </p>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <h3>🎯 04 · CURRENT FOCUS</h3>
+      <p>
+        Strengthening Java and Spring Boot development,
+        mastering React integration, exploring LLMs,
+        RAG pipelines, prompt engineering and intelligent
+        application development.
+      </p>
+      <p>
+        <img src="https://img.shields.io/badge/Backend_Development-2563EB?style=flat-square" />
+        <img src="https://img.shields.io/badge/LLM_Exploration-7C3AED?style=flat-square" />
+        <img src="https://img.shields.io/badge/Continuous_Learning-0891B2?style=flat-square" />
+      </p>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <b>BUILD · INTEGRATE · INNOVATE · EVOLVE</b>
+</p>
+
+<hr/>
+---
 
 ## PROFILE OVERVIEW
 
