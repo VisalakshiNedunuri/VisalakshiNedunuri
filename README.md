@@ -61,12 +61,7 @@
 ---
 ---
 
-## 📈 GitHub Stats
-## 📈 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=VisalakshiNedunuri&show_icons=true&theme=tokyonight)  
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=VisalakshiNedunuri&layout=compact&theme=radical)  
+## 📈 GitHub Stats  
 
 ![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=VisalakshiNedunuri&theme=gruvbox)  
 
