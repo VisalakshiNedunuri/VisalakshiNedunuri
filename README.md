@@ -21,7 +21,7 @@
 </p>
 ---
 
- <h2 align="center">ABOUT ME</h2>
+ <h2 align="center">✦ ABOUT ME ✦</h2>
 
 <p align="center">
   <i>Passionate about software development, intelligent applications and continuous growth.</i>
