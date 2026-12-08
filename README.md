@@ -1,15 +1,53 @@
-## VISALAKSHI NEDUNURI
+<h1 align="center">VISALAKSHI NEDUNURI</h1>
+
+<h3 align="center">Aspiring Full Stack Java Developer</h3>
+
+<p align="center">
+  <strong>JAVA · SPRING BOOT · REACT.JS · MYSQL · PL/SQL· REST API DEVELOPMENT · RAG · LLMs · AI ·  </strong>
+</p>
+
+<p align="center">
+  Building practical applications through clean code, continuous learning, and problem solving.
+</p>
+
+---
+
+## PROFILE OVERVIEW
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>01 · Developer Profile</h3>
+      <p>Computer Science and Engineering graduate focused on Full Stack Java Development and practical software engineering.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>02 · Technology Stack</h3>
+      <p>Java, Spring Boot, React.js, JavaScript, MySQL, Spring Data JPA, Hibernate, and REST APIs.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>03 · What I Build</h3>
+      <p>Full Stack applications, RESTful services, database-driven systems, and interactive dashboards.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>04 · Current Focus</h3>
+      <p>Backend engineering, Full Stack development, advanced Java concepts, and data structures and algorithms.</p>
+    </td>
+  </tr>
+</table>
+
 ---
 
 ## ABOUT ME
 
 I am a Computer Science and Engineering graduate with a strong interest in software development and building practical web applications.
 
-My primary focus is Full Stack Java Development. I have hands-on project experience in developing backend services using Java and Spring Boot, creating interactive frontend applications using React.js, and managing relational databases with MySQL.
+My primary focus is Full Stack Java Development. I have hands-on project experience developing backend services using Java and Spring Boot, creating interactive frontend applications using React.js, and managing relational databases with MySQL.
 
 I enjoy exploring technologies, solving programming challenges, and transforming ideas into functional software applications.
 
-- Graduated with a B.Tech in Computer Science and Engineering.
+- B.Tech in Computer Science and Engineering from RGUKT, Srikakulam.
 - Focused on Java-based application development.
 - Interested in backend engineering and frontend-backend integration.
 - Enthusiastic about learning software development best practices.
@@ -17,33 +55,78 @@ I enjoy exploring technologies, solving programming challenges, and transforming
 
 ---
 
+## TECHNICAL SKILLS
+
+### Programming Languages
+
+<p>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java">
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="SQL">
+</p>
+
+### Backend Development
+
+<p>
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot">
+  <img src="https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=flat-square&logo=spring&logoColor=white" alt="Spring Data JPA">
+  <img src="https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white" alt="Hibernate">
+  <img src="https://img.shields.io/badge/REST_APIs-005571?style=flat-square" alt="REST APIs">
+</p>
+
+### Frontend Development
+
+<p>
+  <img src="https://img.shields.io/badge/React.js-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React.js">
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5">
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3">
+</p>
+
+### Database Management
+
+<p>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL">
+</p>
+
+### Tools and Platforms
+
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub">
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" alt="Postman">
+  <img src="https://img.shields.io/badge/Eclipse-2C2255?style=flat-square&logo=eclipseide&logoColor=white" alt="Eclipse IDE">
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="VS Code">
+</p>
+
+---
+
 ## TECHNICAL KNOWLEDGE
 
-| Area                 | Concepts                                                                   |
-| -------------------- | -------------------------------------------------------------------------- |
-| Core Java            | OOP, Classes, Objects, Constructors, Inheritance, Polymorphism, Interfaces |
-| Java Fundamentals    | Exception Handling, Collections, Static and Instance Members               |
-| Spring Boot          | REST Controllers, Services, Repositories, Spring Data JPA                  |
-| Backend Development  | HTTP Methods, REST API Development, CRUD Operations                        |
-| React.js             | Components, State, Props, Hooks, Event Handling                            |
-| Frontend Integration | Axios, API Requests, Dynamic UI Updates                                    |
-| SQL                  | Joins, Subqueries, Aggregate Functions, Constraints, Window Functions      |
-| Database             | MySQL, Relational Database Concepts, Data Operations                       |
-| Problem Solving      | Data Structures and Algorithms Fundamentals                                |
+| Area | Concepts |
+|---|---|
+| Core Java | OOP, classes, objects, constructors, inheritance, polymorphism, interfaces |
+| Java Fundamentals | Exception handling, collections, static and instance members |
+| Spring Boot | REST controllers, services, repositories, Spring Data JPA |
+| Backend Development | HTTP methods, REST API development, CRUD operations |
+| React.js | Components, state, props, hooks, event handling |
+| Frontend Integration | Axios, API requests, dynamic UI updates |
+| SQL | Joins, subqueries, aggregate functions, constraints, window functions |
+| Database | MySQL, relational database concepts, data operations |
+| Problem Solving | Data structures and algorithms fundamentals |
 
 ---
 
 ## FEATURED PROJECTS
 
-### 01. Asset Management System
+### 01 · Asset Management System
 
 **Full Stack Web Application**
 
 A web application developed to simplify organizational asset tracking and management through a centralized dashboard.
 
 **Key Features**
-
-- Create, Read, Update and Delete asset records.
+- Create, read, update, and delete asset records.
 - Search assets using unique Asset IDs.
 - Dynamic dashboard with asset statistics.
 - Asset status management.
@@ -52,18 +135,15 @@ A web application developed to simplify organizational asset tracking and manage
 
 **Technology Stack:** Java · Spring Boot · Spring Data JPA · Hibernate · React.js · MySQL · Axios
 
-**Repository:** [View Asset Management System](https://github.com/VisalakshiNedunuri/Asset-Management-System.git)
+**Repository:** [View Asset Management System](YOUR_ASSET_MANAGEMENT_REPOSITORY_URL)
 
----
-
-### 02. IT HelpDesk Management System
+### 02 · IT HelpDesk Management System
 
 **Full Stack Web Application**
 
 An application designed to streamline IT support operations through centralized ticket management and user access functionality.
 
 **Key Features**
-
 - Create and manage IT support tickets.
 - View and update ticket information.
 - Manage ticket status.
@@ -73,17 +153,22 @@ An application designed to streamline IT support operations through centralized 
 
 **Technology Stack:** Java · Spring Boot · React.js · MySQL · REST APIs · Axios
 
-**Repository:** [View IT HelpDesk System](https://github.com/VisalakshiNedunuri/It-helpdesk-system.git)
+**Repository:** [View IT HelpDesk System](YOUR_IT_HELPDESK_REPOSITORY_URL)
 
 ---
 
 ## EDUCATION
 
-**Bachelor of Technology (B.Tech)**
-
-**Branch:** Computer Science and Engineering
-
+**Bachelor of Technology (B.Tech)**  
+**Branch:** Computer Science and Engineering  
 **Institution:** Rajiv Gandhi University of Knowledge Technologies (RGUKT), Srikakulam
+
+---
+
+## CERTIFICATIONS
+
+- **NPTEL:** Two Silver-level course certificates.
+- **Udemy:** Data Structures and Algorithms using Python.
 
 ---
 
@@ -91,13 +176,11 @@ An application designed to streamline IT support operations through centralized 
 
 Continuously strengthening my technical foundation through practical implementation and structured learning.
 
-**Current Focus Areas**
-
 - Strengthening Core Java and Advanced Java concepts.
 - Developing backend applications using Spring Boot.
 - Building interactive frontend applications with React.js.
 - Improving SQL and database management skills.
-- Practicing Data Structures and Algorithms.
+- Practicing data structures and algorithms.
 - Exploring software development principles and coding best practices.
 
 ---
@@ -110,6 +193,42 @@ Continuously strengthening my technical foundation through practical implementat
 - Database Design and Management
 - Web Application Development
 - Software Engineering
+
+---
+
+## GITHUB ANALYTICS
+
+<p align="center">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&rank_icon=github" alt="GitHub Statistics">
+  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true" alt="Most Used Languages">
+</p>
+
+<p align="center">
+  <img width="65%" src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&hide_border=true" alt="GitHub Contribution Streak">
+</p>
+
+---
+
+## CONNECT WITH ME
+
+I welcome opportunities to connect with fellow developers, collaborate on meaningful projects, exchange knowledge, and explore opportunities in software development.
+
+<p>
+  <a href="https://github.com/VisalakshiNedunuri">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+  </a>
+  <a href="YOUR_LINKEDIN_PROFILE_URL">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  </a>
+</p>
+
+**Email:** visalakshinedunuri@gmail.com
+
+---
+
+<p align="center">
+  <strong>BUILD WITH PURPOSE · LEARN CONTINUOUSLY · GROW THROUGH INNOVATION</strong>
+</p>
 
 ---
 
