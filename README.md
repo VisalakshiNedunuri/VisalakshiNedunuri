@@ -22,7 +22,7 @@
     </td>
     <td width="50%" valign="top">
       <h3>02 · Technology Stack</h3>
-      <p>Java, Spring Boot, React.js, JavaScript, MySQL, Spring Data JPA, Hibernate, and REST APIs.</p>
+      <p>Java, Spring Boot, React.js, JavaScript, MySQL, Spring Data JPA, Hibernate, and REST APIs,RAG,LLMs,AI</p>
     </td>
   </tr>
   <tr>
@@ -107,12 +107,12 @@ I enjoy exploring technologies, solving programming challenges, and transforming
 |---|---|
 | Core Java | OOP, classes, objects, constructors, inheritance, polymorphism, interfaces |
 | Java Fundamentals | Exception handling, collections, static and instance members |
-| Spring Boot | REST controllers, services, repositories, Spring Data JPA |
+| Spring Boot | REST controllers, services , repositories, Spring Data JPA ,Lombok |
 | Backend Development | HTTP methods, REST API development, CRUD operations |
 | React.js | Components, state, props, hooks, event handling |
-| Frontend Integration | Axios, API requests, dynamic UI updates |
+| Frontend Integration | Axios, API requests, HTML , CSS , Bootstrap , Javascript , React.js |
 | SQL | Joins, subqueries, aggregate functions, constraints, window functions |
-| Database | MySQL, relational database concepts, data operations |
+| Database | MySQL , PL/SQL , Triggers , Cursors , Functions |
 | Problem Solving | Data structures and algorithms fundamentals |
 
 ---
@@ -135,7 +135,7 @@ A web application developed to simplify organizational asset tracking and manage
 
 **Technology Stack:** Java · Spring Boot · Spring Data JPA · Hibernate · React.js · MySQL · Axios
 
-**Repository:** [View Asset Management System](YOUR_ASSET_MANAGEMENT_REPOSITORY_URL)
+**Repository:** [View Asset Management System](https://github.com/VisalakshiNedunuri/Asset-Management-System)
 
 ### 02 · IT HelpDesk Management System
 
@@ -153,7 +153,7 @@ An application designed to streamline IT support operations through centralized 
 
 **Technology Stack:** Java · Spring Boot · React.js · MySQL · REST APIs · Axios
 
-**Repository:** [View IT HelpDesk System](YOUR_IT_HELPDESK_REPOSITORY_URL)
+**Repository:** [View IT HelpDesk System](https://github.com/VisalakshiNedunuri/It-helpdesk-system)
 
 ---
 
@@ -162,13 +162,6 @@ An application designed to streamline IT support operations through centralized 
 **Bachelor of Technology (B.Tech)**  
 **Branch:** Computer Science and Engineering  
 **Institution:** Rajiv Gandhi University of Knowledge Technologies (RGUKT), Srikakulam
-
----
-
-## CERTIFICATIONS
-
-- **NPTEL:** Two Silver-level course certificates.
-- **Udemy:** Data Structures and Algorithms using Python.
 
 ---
 
@@ -196,20 +189,14 @@ Continuously strengthening my technical foundation through practical implementat
 
 ---
 
-## GITHUB ANALYTICS
+## 📈 GitHub Stats  
 
-<p align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&rank_icon=github" alt="GitHub Statistics">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true" alt="Most Used Languages">
-</p>
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=VisalakshiNedunuri&theme=gruvbox)  
 
-<p align="center">
-  <img width="65%" src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&hide_border=true" alt="GitHub Contribution Streak">
-</p>
+![Profile Views](https://komarev.com/ghpvc/?username=VisalakshiNedunuri&color=blue)
 
 ---
-
-## CONNECT WITH ME
+## 📫 CONNECT WITH ME
 
 I welcome opportunities to connect with fellow developers, collaborate on meaningful projects, exchange knowledge, and explore opportunities in software development.
 
@@ -217,7 +204,7 @@ I welcome opportunities to connect with fellow developers, collaborate on meanin
   <a href="https://github.com/VisalakshiNedunuri">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
   </a>
-  <a href="YOUR_LINKEDIN_PROFILE_URL">
+  <a href="https://linkedin.com/in/visalakshi-nedunuri-9a5b6027b">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
 </p>
@@ -229,17 +216,6 @@ I welcome opportunities to connect with fellow developers, collaborate on meanin
 <p align="center">
   <strong>BUILD WITH PURPOSE · LEARN CONTINUOUSLY · GROW THROUGH INNOVATION</strong>
 </p>
-
----
-
-## 📈 GitHub Stats  
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=VisalakshiNedunuri&theme=gruvbox)  
-
-![Profile Views](https://komarev.com/ghpvc/?username=VisalakshiNedunuri&color=blue)
-
----
-
 
 ## 📫 Connect with Me
 - 📧 Email: visalakshinedunuri@gmail.com
