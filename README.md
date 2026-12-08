@@ -20,51 +20,50 @@
   continuous learning and problem solving.
 </p>
 ---
-<h2 align="center">✦ ABOUT ME ✦</h2>
+
+ <h2 align="center">ABOUT ME</h2>
 
 <p align="center">
-  <i>Driven by technology, continuous learning and innovation.</i>
+  <i>Passionate about software development, intelligent applications and continuous growth.</i>
 </p>
+
+<p>
+  Hello! I'm <b>Visalakshi Nedunuri</b>, a Computer Science and Engineering
+  graduate aspiring to become a <b>Full Stack Java Developer with AI Integration</b>.
+</p>
+
+<p>
+  I enjoy building practical web applications, developing backend services,
+  creating interactive user interfaces and exploring how AI technologies
+  can enhance modern software applications.
+</p>
+
+### 🎓 Education
+- B.Tech in Computer Science and Engineering
+- Rajiv Gandhi University of Knowledge Technologies (RGUKT), Srikakulam
+
+### 💻 Development Interests
+- Full Stack Development using Java, Spring Boot and React.js.
+- REST API development and database management using MySQL.
+- Building scalable and maintainable web applications.
+- Integrating AI capabilities into software applications.
+
+### 🤖 Exploring AI Technologies
+- Large Language Models (LLMs)
+- Retrieval-Augmented Generation (RAG)
+- Generative AI and Prompt Engineering
+- Embeddings and Vector Databases
+
+### 🌱 My Approach to Development
+
+I believe in learning by building, strengthening fundamentals through
+practice, and continuously exploring technologies that solve real-world problems.
 
 <p align="center">
-  Computer Science graduate aspiring to become a Full Stack Java Developer,
-  passionate about building practical applications and exploring AI integration.
+  <b>LEARN · BUILD · INTEGRATE · INNOVATE</b>
 </p>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🎓 Academic Background</h3>
-      <p>
-        <b>B.Tech – Computer Science and Engineering</b><br>
-        Rajiv Gandhi University of Knowledge Technologies (RGUKT), Srikakulam.
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>💻 Development Focus</h3>
-      <p>
-        Building full stack applications using Java, Spring Boot,
-        React.js and MySQL, with an interest in clean and maintainable code.
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>⚙️ Technical Interests</h3>
-      <p>
-        Backend development, REST APIs, database management,
-        frontend integration and AI-powered applications.
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🌱 Learning & Exploring</h3>
-      <p>
-        Large Language Models (LLMs), Retrieval-Augmented Generation (RAG),
-        Generative AI, problem-solving and software engineering practices.
-      </p>
-    </td>
-  </tr>
-</table>
+<hr/>
 
 <br>
 
