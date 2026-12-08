@@ -54,17 +54,6 @@
 - Generative AI and Prompt Engineering
 - Embeddings and Vector Databases
 
-### 🌱 My Approach to Development
-
-I believe in learning by building, strengthening fundamentals through
-practice, and continuously exploring technologies that solve real-world problems.
-
-<p align="center">
-  <b>LEARN · BUILD · INTEGRATE · INNOVATE</b>
-</p>
-
-<hr/>
-
 <br>
 
 <h3 align="center">MY APPROACH</h3>
@@ -153,87 +142,6 @@ practice, and continuously exploring technologies that solve real-world problems
 </p>
 
 <hr/>
----
----
-<h2 align="center">✦ ABOUT ME ✦</h2>
-
-<p align="center">
-  <i>Passionate about technology, engineering solutions and continuous growth.</i>
-</p>
-
-<p align="center">
-  I'm a Computer Science and Engineering graduate with a strong interest
-  in building practical software applications and exploring emerging technologies.
-</p>
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🎓 Academic Background</h3>
-      <p>
-        <b>Bachelor of Technology</b><br>
-        Computer Science and Engineering<br>
-        Rajiv Gandhi University of Knowledge Technologies (RGUKT), Srikakulam
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>💻 Development Focus</h3>
-      <p>
-        Focused on Full Stack Java Development, with hands-on experience
-        building backend services using Spring Boot, interactive frontend
-        applications using React.js, and database-driven solutions using MySQL.
-      </p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>⚙️ Engineering Interests</h3>
-      <p>
-        Interested in backend engineering, REST API development,
-        frontend-backend integration, database management,
-        and AI-integrated application development.
-      </p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🌱 Learning & Growth</h3>
-      <p>
-        Exploring Large Language Models (LLMs), Retrieval-Augmented
-        Generation (RAG), Generative AI, software engineering
-        practices, and problem-solving techniques.
-      </p>
-    </td>
-  </tr>
-</table>
-
-<h3 align="center">MY DEVELOPMENT PHILOSOPHY</h3>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Continuous_Learning-2563EB?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Problem_Solving-7C3AED?style=for-the-badge">
-  <img src="https://img.shields.io/badge/Innovation-0891B2?style=for-the-badge">
-</p>
-
-<p align="center">
-  <b>Turning ideas into applications, challenges into opportunities.</b>
-</p>
-
-<hr/>
----
-
-## ABOUT ME
-
-I am a Computer Science and Engineering graduate with a strong interest in software development and building practical web applications.
-
-My primary focus is Full Stack Java Development. I have hands-on project experience developing backend services using Java and Spring Boot, creating interactive frontend applications using React.js, and managing relational databases with MySQL.
-
-I enjoy exploring technologies, solving programming challenges, and transforming ideas into functional software applications.
-
-- B.Tech in Computer Science and Engineering from RGUKT, Srikakulam.
-- Focused on Java-based application development.
-- Interested in backend engineering and frontend-backend integration.
-- Enthusiastic about learning software development best practices.
-- Committed to continuous learning and technical improvement.
-
 ---
 
 ## TECHNICAL SKILLS
