@@ -216,12 +216,6 @@ I welcome opportunities to connect with fellow developers, collaborate on meanin
 ---
 
 <p align="center">
-  <strong>BUILD WITH PURPOSE · LEARN CONTINUOUSLY · GROW THROUGH INNOVATION</strong>
+  <strong>**BUILD WITH PURPOSE · LEARN CONTINUOUSLY · GROW THROUGH INNOVATION**</strong>
 </p>
 
-## 📫 Connect with Me
-- 📧 Email: visalakshinedunuri@gmail.com
-- 💼 [LinkedIn](https://linkedin.com/in/visalakshi-nedunuri-9a5b6027b)  
-  
-
-✨ *“Sparking creativity with code and data.”*  
