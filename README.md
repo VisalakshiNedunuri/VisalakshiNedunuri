@@ -68,8 +68,6 @@
   <b>Learn continuously. Build thoughtfully. Grow professionally.</b>
 </p>
 
-<hr/>
-
 ---
 <h2 align="center">✦ PROFILE OVERVIEW ✦</h2>
 
