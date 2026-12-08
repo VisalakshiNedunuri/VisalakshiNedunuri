@@ -93,32 +93,69 @@
 
 <hr/>
 ---
+<h2 align="center">✦ ABOUT ME ✦</h2>
 
-## PROFILE OVERVIEW
+<p align="center">
+  <i>Passionate about technology, engineering solutions and continuous growth.</i>
+</p>
+
+<p align="center">
+  I'm a Computer Science and Engineering graduate with a strong interest
+  in building practical software applications and exploring emerging technologies.
+</p>
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>01 · Developer Profile</h3>
-      <p>Computer Science and Engineering graduate focused on Full Stack Java Development and practical software engineering.</p>
+      <h3>🎓 Academic Background</h3>
+      <p>
+        <b>Bachelor of Technology</b><br>
+        Computer Science and Engineering<br>
+        Rajiv Gandhi University of Knowledge Technologies (RGUKT), Srikakulam
+      </p>
     </td>
     <td width="50%" valign="top">
-      <h3>02 · Technology Stack</h3>
-      <p>Java, Spring Boot, React.js, JavaScript, MySQL, Spring Data JPA, Hibernate, and REST APIs,RAG,LLMs,AI</p>
+      <h3>💻 Development Focus</h3>
+      <p>
+        Focused on Full Stack Java Development, with hands-on experience
+        building backend services using Spring Boot, interactive frontend
+        applications using React.js, and database-driven solutions using MySQL.
+      </p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>03 · What I Build</h3>
-      <p>Full Stack applications, RESTful services, database-driven systems, and interactive dashboards.</p>
+      <h3>⚙️ Engineering Interests</h3>
+      <p>
+        Interested in backend engineering, REST API development,
+        frontend-backend integration, database management,
+        and AI-integrated application development.
+      </p>
     </td>
     <td width="50%" valign="top">
-      <h3>04 · Current Focus</h3>
-      <p>Backend engineering, Full Stack development, advanced Java concepts, and data structures and algorithms.</p>
+      <h3>🌱 Learning & Growth</h3>
+      <p>
+        Exploring Large Language Models (LLMs), Retrieval-Augmented
+        Generation (RAG), Generative AI, software engineering
+        practices, and problem-solving techniques.
+      </p>
     </td>
   </tr>
 </table>
 
+<h3 align="center">MY DEVELOPMENT PHILOSOPHY</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Continuous_Learning-2563EB?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Problem_Solving-7C3AED?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Innovation-0891B2?style=for-the-badge">
+</p>
+
+<p align="center">
+  <b>Turning ideas into applications, challenges into opportunities.</b>
+</p>
+
+<hr/>
 ---
 
 ## ABOUT ME
