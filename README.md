@@ -21,21 +21,6 @@
 </p>
 
 ---
----
-
-<h1 align="center">VISALAKSHI NEDUNURI</h1>
-
-<h3 align="center">Aspiring Full Stack Java Developer with  Integrated AI</h3>
-
-<p align="center">
-  <strong>JAVA · SPRING BOOT · REACT.JS · MYSQL · PL/SQL· REST API DEVELOPMENT · RAG · LLMs · AI ·  </strong>
-</p>
-
-<p align="center">
-  Building practical applications through clean code, continuous learning, and problem solving.
-</p>
-
----
 
 ## PROFILE OVERVIEW
 
