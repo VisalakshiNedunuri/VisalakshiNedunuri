@@ -1,3 +1,27 @@
+<p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:6A11CB,50:2575FC,100:00C6FF&height=230&section=header&text=VISALAKSHI%20NEDUNURI&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=ASPIRING%20FULL%20STACK%20JAVA%20DEVELOPER&descAlignY=58&descSize=17&animation=fadeIn"
+    width="100%"
+    alt="Visalakshi Nedunuri - Full Stack Java Developer"
+  />
+</p>
+
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img
+      src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1000&color=2575FC&center=true&vCenter=true&width=850&lines=Java+%7C+Spring+Boot+%7C+React.js+%7C+MySQL;Building+Full+Stack+Applications;Exploring+LLMs+and+RAG+Applications"
+      alt="Developer tagline"
+    />
+  </a>
+</p>
+
+<p align="center">
+  Building practical applications through clean code,
+  continuous learning and problem solving.
+</p>
+
+---
+
 <h1 align="center">VISALAKSHI NEDUNURI</h1>
 
 <h3 align="center">Aspiring Full Stack Java Developer with  Integrated AI</h3>
